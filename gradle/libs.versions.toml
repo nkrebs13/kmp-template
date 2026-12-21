@@ -39,7 +39,7 @@ spotless = "8.12.0"
 ktlint = "1.8.0"
 
 # ── Optional: not referenced by the build; kept current by Dependabot. Reference as libs.<alias> to use. ──
-androidx-core = "1.19.1"
+androidx-core = "1.20.0"
 # JetBrains (org.jetbrains.androidx.*) KMP builds; versioned independently of Google's androidx.
 androidx-lifecycle-multiplatform = "2.11.0"
 androidx-navigation-multiplatform = "2.10.0"
