@@ -1,10 +1,10 @@
 [versions]
 # Core
 agp = "9.5.3"
-kotlin = "2.4.21"
-compose-multiplatform = "1.12.2"
+kotlin = "2.5.0"
+compose-multiplatform = "1.13.0"
 # The Material 3 artifacts are versioned separately from the rest of Compose Multiplatform.
-compose-multiplatform-material3 = "1.9.0"
+compose-multiplatform-material3 = "1.13.0"
 
 # Android SDK levels (read by the convention plugins in build-logic/)
 android-compile-sdk = "37"
@@ -50,11 +50,11 @@ androidx-work = "2.12.0"
 androidx-test-runner = "1.7.0"
 androidx-test-core = "1.7.0"
 kotlinx-serialization = "1.13.0"
-kotlinx-datetime = "0.8.0"
+kotlinx-datetime = "0.9.1"
 koin = "4.2.2"
 ktor = "3.6.2"
 coil = "3.6.3"
-ksp = "2.3.14"
+ksp = "2.3.16"
 tink = "1.24.0"
 # ── End optional ──
 
